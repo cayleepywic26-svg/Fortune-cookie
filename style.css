@@ -1,0 +1,37 @@
+body{
+    background-color: rgb(172, 235, 235);
+    font-family: 'Times New Roman', Times, serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 200px;
+}
+
+button{
+    background-color: rgb(126, 196, 196);
+    border-color: rgb(213, 249, 249);
+    border-radius: 20%;
+}
+
+
+#fortune{
+    color: black
+    opacity: 0;
+    transition: opacity 0.8s ease;
+}
+#fortune.visible{
+    opacity:1;
+}
+
+
+
+@keyframes shake{
+    0%, 100% {transform: rotate(0deg);} /*still*/
+    25% {transform: rotte(-12deg);} /*left*/
+    75%{transform: rotate(12 deg);} /*right*/
+
+}
+.shaking{
+    animation: shake 0.4 ease;
+}
